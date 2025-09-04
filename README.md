@@ -125,7 +125,7 @@ This modular structure ensures:
 
 ```bash
 # 1. Clone the repository
-git clone <repo-link>
+git clone [https://github.com/princu2701/TEPL_NFA_Project.git]
 cd NFTEPL
 
 # 2. Install dependencies via Maven
