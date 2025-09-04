@@ -1,4 +1,4 @@
-# 🧪 QA Testing Report – TEPL NFA System (BPAAS V2.0)
+# 🧪 QA Testing Report – TEPL NFA System
 
 ## 📌 Project Overview
 This repository documents my QA testing work on the **TEPL – NFA System (Business Process Automation as a Service V2.0)**.  
@@ -168,11 +168,5 @@ mvn -Dtest=AdminTestClass1 test
 
 ---
 
-👤 **Author:** QA Tester  
-📅 **Timeline:** Ongoing (2025)  
-
-
----
-
-✅ Now every single word is inside the same markdown block.  
-Do you also want me to **add a small severity-wise bug count table** (Critical, High, Medium, Low) so recruiters get a quick glance of your testing impact?
+👤 **Author:** STE Prince Raj 
+📅 **Timeline:** Ongoing (2025) 
